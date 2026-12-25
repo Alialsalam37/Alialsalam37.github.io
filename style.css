@@ -1,0 +1,148 @@
+/* Colors: change these to restyle the whole page */
+:root {
+  --background: #f6f8f8;
+  --surface: #ffffff;
+  --text: #1c2b2d;
+  --muted: #536567;
+  --border: #d5dede;
+  --accent: #0b6b6b;
+  --accent-dark: #084f4f;
+}
+
+/* Include padding and borders in element widths */
+* {
+  box-sizing: border-box;
+}
+
+/* Page */
+body {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background: var(--background);
+  color: var(--text);
+  font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+/* Header */
+header {
+  margin-bottom: 2rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 10vw, 4rem); /* smallest, preferred, largest */
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+header p {
+  margin: 12px 0 0;
+  color: var(--accent);
+  font-size: 1.25rem;
+}
+
+/* Sections */
+section {
+  margin-bottom: 1rem;
+}
+
+section:last-child {
+  margin-bottom: 0;
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-size: 1.5rem;
+  line-height: 1.3;
+}
+
+section p {
+  margin: 0;
+}
+
+/* Skills */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skills li {
+  padding: 4px 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+/* Project card */
+.card {
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+.card p {
+  margin-bottom: 20px;
+  color: var(--muted);
+}
+
+/* Links that look like buttons */
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.button {
+  padding: 8px 18px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button.primary,
+.button:hover {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.button.primary:hover {
+  background: var(--accent-dark);
+}
+
+/* Outline for people using the keyboard */
+.button:focus-visible {
+  outline: 3px solid var(--text);
+  outline-offset: 3px;
+}
+
+/* Small screens */
+@media (max-width: 480px) {
+  body {
+    padding: 40px 16px;
+  }
+
+  header {
+    margin-bottom: 40px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+}
